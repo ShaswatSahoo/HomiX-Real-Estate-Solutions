@@ -1,34 +1,21 @@
-# HomiX – Real Estate Solutions (MERN Stack)
+# HomiX – Real Estate Solutions
 
-A full-stack real estate web application developed as an MCA Major Project.
-Users can buy, sell, and rent properties with secure authentication,
-advanced search filters, and AI-powered chatbot assistance.
-
-## Tech Stack
-- Frontend: React.js (Vite), Tailwind CSS
-- Backend: Node.js, Express.js
-- Database: MongoDB Atlas
-- Authentication: Google OAuth & JWT
-- Image Storage: Firebase
-- AI Chatbot: Gemini API
+Full-stack MERN real estate web application to buy, sell, and rent properties.
 
 ## Features
-- User authentication (Google & manual login)
-- Create, edit, delete property listings
-- Property search & filters (price, location, keywords)
-- Profile management
-- Secure REST APIs
-- Firebase image uploads
-- Responsive UI
-- AI chatbot for real estate queries
+- Google & Manual Authentication (JWT)
+- Property Listing (Create, Edit, Delete)
+- Search & Filters (Price, Location, Keywords)
+- Firebase Image Upload
+- AI Chatbot using Gemini API
+- Responsive UI (Tailwind CSS)
 
-## Architecture
-- Client–Server architecture
-- RESTful APIs
-- MongoDB collections for users & listings
-- Firebase for image storage
+## Tech Stack
+Frontend: React, Vite, Tailwind CSS  
+Backend: Node.js, Express.js  
+Database: MongoDB  
+Auth: Google OAuth, JWT  
+Storage: Firebase  
 
-## How to Run
-```bash
-npm install
-npm run dev
+## Author
+Shaswat Swarup Sahoo (MCA)
